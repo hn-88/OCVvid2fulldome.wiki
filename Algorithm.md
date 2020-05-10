@@ -3,3 +3,7 @@
 * From the view angle, the "flat" video is mapped onto a sphere with one of the mappings at [http://paulbourke.net/dome/fisheye/](http://paulbourke.net/dome/fisheye/)
 * From the width, height is calculated to maintain aspect ratio
 * Once all the calculations are done, the remap function is used to speed up processing, without the need to recalculate mappings for each frame as in Blender etc.
+
+### First trial
+I'll approximate the mapping by just setting the flat video centred on a blank Equirectangular 360 canvas. As long as the video is not too large, that is, it doesn't extend too far in latitude, mapping the equi360 to a 180 degree fisheye can easily be done using the techniques in [OCVWarp](https://github.com/hn-88/OCVWarp). Once the fisheye image is ready, it can be rotated to any part of the screen to match the desired view angle.
+
