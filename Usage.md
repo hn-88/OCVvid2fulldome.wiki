@@ -21,3 +21,16 @@ Finished writing.
 ```
 * OCVvid2fulldome will save the entered parameters as an ini file in the same directory as the output video file, with the same name with .ini at the end.
 * If a previously created ini file is available, that can be passed to the executable as the first command-line argument, like ```./OCVvid2fulldome ~/Downloads/outputW2Earth720.ini```. In this case, you don't need to manually input all the parameters again.
+* The following keyboard commands can be used while OCVvid2fulldome is running - 
+```
+ESC, x or X to exit
+u, + or =   to increase latitude of all videos by 1 degree - the angle seen vertically in output
+m, - or _   to decrease latitude by 1 degree 
+U           to increase latitude by 10 degrees
+M           to decrease latitude by 10 degrees
+k, ] or }   to increase longitude of all videos by 1 degree - the angle seen horizontally in output
+h, [ or {   to decrease longitude by 1 degree - the angle seen horizontally in output
+K           to increase longitude by 10 degrees
+H           to decrease longitude by 10 degrees
+d or D      to toggle display of warped file. Turning off display marginally increases processing speed.
+```
