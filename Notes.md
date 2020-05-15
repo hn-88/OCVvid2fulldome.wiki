@@ -1,0 +1,3 @@
+Please note the following caveats when using OCVvid2fulldome:
+* The input video frame rates are not considered. Each frame of each input video is mapped to one output video frame, and the output video frame-rate is what you have specified. So, if input videos are of different frame-rates, you will notice that they go out of sync. You can change the input video frame-rate using various methods which can be found by googling.
+* If two videos overlap, the overlap pixels will be the sum of the two videos' pixels. 
