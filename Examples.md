@@ -1,0 +1,10 @@
+Example use cases include scenes like this one, from the planetarium show [Cosmic Colors](https://glpa.org/cosmic-colors-kit) -
+![Cosmic Colors screenshot](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Screenshot%20from%202020-05-15%2013-46-58.jpg)
+
+Such an effect can usually be created with Adobe After Effects or something similar, using tools like DomeXF Dome master plugin.
+
+Using OCVvid2fulldome and a haphazard collection of video files, without arranging them properly in an aesthetic manner, I got this screenshot, where 10 videos (with some duplicates) are projected at different angles and sizes.
+![OCVvid2fulldome screenshot](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Screenshot%20from%20output10.avi.jpg)
+
+The ini file related to the above is [here](https://github.com/hn-88/OCVWarpWikiImages/blob/master/output10.ini).
+
