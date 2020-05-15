@@ -1,7 +1,7 @@
 * OCVvid2fulldome takes "normal" or "flat" videos as input, and outputs a video with 180-degree fisheye distortion, like a video made from "fulldome masters".
-* OCVvid2fulldome **MUST** to be run from a terminal, or command prompt in Windows.
+* OCVvid2fulldome **MUST** be run from a terminal, or command prompt in Windows.
 * When run for the first time, OCVvid2fulldome asks you to input various parameters like output video width, (which is equal to output video height, since fulldome masters are square in shape).
-* When asked, output filename and path must be specified with extension, like ```filename.mp4``` or ```myfilename.avi``` or ```anothername.mkv```.
+* When asked, output filename and path must be specified with extension, like ```filename.mp4``` or ```my file name.avi``` or ```anothername.mkv```.
 * Typical output is shown below. If a large number of input videos are chosen and the output video width is large, OCVvid2fulldome will take a few seconds to calculate the internal remap files. This will be shown on the command-line as ```Vid1 x:90 y:20``` etc.
 ```
 ini file not supplied or unreadable. So, manual inputs ...
