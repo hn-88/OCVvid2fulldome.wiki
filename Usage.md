@@ -1,0 +1,23 @@
+* OCVvid2fulldome takes "normal" or "flat" videos as input, and outputs a video with 180-degree fisheye distortion, like a video made from "fulldome masters".
+* OCVvid2fulldome **MUST** to be run from a terminal, or command prompt in Windows.
+* When run for the first time, OCVvid2fulldome asks you to input various parameters like output video width, (which is equal to output video height, since fulldome masters are square in shape).
+* When asked, output filename and path must be specified with extension, like ```filename.mp4``` or ```myfilename.avi``` or ```anothername.mkv```.
+* Typical output is shown below. If a large number of input videos are chosen and the output video width is large, OCVvid2fulldome will take a few seconds to calculate the internal remap files. This will be shown on the command-line as ```Vid1 x:90 y:20``` etc.
+```
+ini file not supplied or unreadable. So, manual inputs ...
+Enter Output video width (=height): 1024
+Enter Output video framerate (fps): 20
+Enter Output video fourcc (default is XVID): 
+Enter number of videos (max=99): 2
+Enter desired position for this video as degrees longitude, back = 0: 180
+Enter desired height for this video as degrees latitude, horizon = 0: 30
+Enter desired width for this video in degrees: 60
+Enter desired position for this video as degrees longitude, back = 0: 90
+Enter desired height for this video as degrees latitude, horizon = 0: 20
+Enter desired width for this video in degrees: 60
+Vid1 x:90 y:20Output codec type: XVID
+Frame: 250  fps: 15.0           
+Finished writing.
+```
+* OCVvid2fulldome will save the entered parameters as an ini file in the same directory as the output video file, with the same name with .ini at the end.
+* If a previously created ini file is available, that can be passed to the executable as the first command-line argument, like ```./OCVvid2fulldome ~/Downloads/outputW2Earth720.ini```. In this case, you don't need to manually input all the parameters again.
