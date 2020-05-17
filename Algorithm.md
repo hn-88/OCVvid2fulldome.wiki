@@ -11,3 +11,6 @@ I'll approximate the mapping by just setting the flat video centred on a blank E
 Instead of the two-stage mapping as in Version 1.0, I'll try to directly map each video to latitude and longitude, as in the image below, where a 8x3 aspect ratio image is being mapped onto the dome, with its centre at a height of 15 degrees, width of 80 degrees and height of 30 degrees.
 
 ![Mapping example 8x3](https://github.com/hn-88/OCVWarpWikiImages/raw/master/4x3.jpg)
+
+### Version 2.0
+With this version, I will attempt to more accurately map the flat video onto the hemisphere so that a viewer at the centre of the dome accurately sees the flat video's projection at the desired latitude and longitude.
