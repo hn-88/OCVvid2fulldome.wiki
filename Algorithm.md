@@ -12,5 +12,8 @@ Instead of the two-stage mapping as in Version 1.0, I'll try to directly map eac
 
 ![Mapping example 8x3](https://github.com/hn-88/OCVWarpWikiImages/raw/master/4x3.jpg)
 
+### Version 1.6
+This uses something similar to 1.0, but less buggy.
+
 ### Version 2.0
 With this version, I will attempt to more accurately map the flat video onto the hemisphere so that a viewer at the centre of the dome accurately sees the flat video's projection at the desired latitude and longitude.
