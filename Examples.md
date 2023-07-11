@@ -11,4 +11,4 @@ The ini file related to the above is [here](https://github.com/hn-88/OCVWarpWiki
 
 With version 1.6, an ini file similar to the one above results in the image below. We see that the angle mapping has changed, with the direction of the angles specified in the ini file being mapped differently.
 
-![OCVvid2fulldome screenshot](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Screenshot%20from%20output10v1_6.avi.jpg)
+![OCVvid2fulldome v1.6 screenshot](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Screenshot%2520from%2520output10v1_6.avi.jpg)
