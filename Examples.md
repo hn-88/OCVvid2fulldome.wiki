@@ -9,6 +9,6 @@ Using OCVvid2fulldome and a haphazard collection of video files, without arrangi
 
 The ini file related to the above is [here](https://github.com/hn-88/OCVWarpWikiImages/blob/master/output10.ini).
 
-With version 1.6, an ini file similar to the one above results in the image below. We see that the angle mapping has changed, with the direction of the angles specified in the ini file being mapped differently. This seems to be a difference in behaviour between Windows and Linux builds - need to verify if exactly the same code produces different behaviour for the executable on Windows and Linux. 
+With version 1.6, an ini file similar to the one above results in the image below. We see that the angle mapping has changed, with the direction of the angles specified in the ini file being mapped differently. This seems to be a difference in behaviour between Windows and Linux builds - need to verify if exactly the same code produces different behaviour for the executable on Windows and Linux. The screenshot above is from Linux, the screenshots below are from Windows.
 
-![OCVvid2fulldome v1.6 screenshot](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Screenshot%2520from%2520output10v1_6.avi.jpg)
+![OCVvid2fulldome v1.6 screenshot on Windows](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Screenshot%2520from%2520output10v1_6.avi.jpg)
