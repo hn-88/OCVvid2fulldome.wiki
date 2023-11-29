@@ -31,4 +31,14 @@ D:/Input/Filenm.avi
 76
 #vidw0
 270
-```  
+```
+In this case, the input image would look like this (generated with [Natron](https://natrongithub.github.io/))
+![16x9 video input](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Checkerboard16x9.jpg)
+
+and the output image would look like this.
+![270 degree coverage with OCVvid2fulldome v1.6](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Checkerboard16x9F270.jpg)
+
+Once this is "warped" for the "mirrordome" using transform type 4 in OCVWarp, the result looks like this:
+![270 degree coverage with OCVvid2fulldome v1.6 warped for mirrordome projection](https://github.com/hn-88/OCVWarpWikiImages/raw/master/Checkerboard16x9W270.jpg).
+
+Natron's G'MIC filter "Square to Circle" is an option if you have a square video to start with, or if you can afford to crop the video. But Natron is much more unstable and slow for video to video conversions, it prefers image sequences. 
